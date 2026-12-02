@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making an autonomous data agent observable (protected) | Jen Lam</title>
+<meta name="description" content="A password-protected case study by Jen Lam.">
+<link rel="canonical" href="https://jenlam-ai.github.io/work/data-engineering-agent/">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c1012">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Making an autonomous data agent observable (protected) | Jen Lam">
+<meta property="og:description" content="A password-protected case study by Jen Lam.">
+<meta property="og:url" content="https://jenlam-ai.github.io/work/data-engineering-agent/">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../../"><i aria-hidden="true"></i>jen lam</a>
+  <nav class="nav" aria-label="Main">
+    <a class="hide-sm" href="../../#leadership">Leadership</a>
+    <a href="../../#work">Work</a>
+    <a class="hide-sm" href="../../#projects">Projects</a>
+    <a href="mailto:jen@aiwithjen.com">Contact</a>
+    <button class="kbd" type="button" data-palette aria-label="Open the command menu">⌘K</button>
+  </nav>
+</div></header>
+<main id="main">
+
+<div class="unlock" id="unlock">
+  <p class="label">Password protected</p>
+  <h1 style="font-size:32px">Making an autonomous data agent observable</h1>
+  <p class="muted" style="margin-top:12px">This case study includes internal Microsoft work. Enter the password to read it, or <a href="mailto:jen@aiwithjen.com">email me</a> for access.</p>
+  <form id="unlock-form">
+    <label class="sr" for="unlock-pw" style="position:absolute;left:-9999px">Password</label>
+    <input id="unlock-pw" type="password" autocomplete="current-password" required>
+    <button type="submit">Unlock</button>
+  </form>
+  <p class="err" id="unlock-err" role="alert"></p>
+</div>
+<div id="protected" hidden data-payload='{"salt":"VrUThgqntJ+7KkEfALBcmg==","iv":"6kmzEfILlgzl5pci","iter":310000,"data":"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","title":"Making an autonomous data agent observable | Jen Lam"}'></div>
+</main>
+<footer class="foot"><div class="wrap">
+  <span>Jen Lam · Boston, MA · Remote · built from scratch, no template</span>
+  <nav aria-label="Elsewhere">
+    <a href="mailto:jen@aiwithjen.com">jen@aiwithjen.com</a>
+    <a href="https://www.linkedin.com/in/jenniferkelleman">LinkedIn</a>
+    <a href="https://github.com/jkelleman">GitHub</a>
+  </nav>
+</div></footer>
+<div class="palette" id="palette" role="dialog" aria-modal="true" aria-label="Command menu">
+  <div class="palette-box">
+    <input type="text" placeholder="Jump to…" aria-label="Search pages and sections">
+    <ul><li><a href="../../#ask">Ask my career<span>console</span></a></li><li><a href="../../#leadership">How I lead<span>section</span></a></li><li><a href="../../work/semantic-layer/">A semantic layer agents can query<span>protected</span></a></li><li><a href="../../work/pipeline-error-evals/">Setting the quality bar for an AI assistant<span>protected</span></a></li><li><a href="../../work/data-engineering-agent/">Making an autonomous data agent observable<span>protected</span></a></li><li><a href="../../work/early-ml-products/">Earlier work: personalization, a sizing model and experiments<span>case study</span></a></li><li><a href="../../#pipeline">Career pipeline<span>section</span></a></li><li><a href="../../#principles">Principles<span>section</span></a></li><li><a href="../../#projects">Projects<span>section</span></a></li><li><a href="../../#skills">Skills<span>section</span></a></li><li><a href="mailto:jen@aiwithjen.com">Email Jen<span>contact</span></a></li><li><a href="https://www.linkedin.com/in/jenniferkelleman">LinkedIn<span>external</span></a></li><li><a href="https://github.com/jkelleman">GitHub<span>external</span></a></li></ul>
+  </div>
+</div>
+<script src="../../app.js" defer></script>
+<script src="../../unlock.js"></script>
+</body>
+</html>
